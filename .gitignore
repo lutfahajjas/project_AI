@@ -1,0 +1,17 @@
+# Rahasia
+.env
+.env.*
+
+# Paket dan cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Foto yang diunggah pengguna
+uploads/
+
+# File sistem
+Thumbs.db
+desktop.ini
+.DS_Store
